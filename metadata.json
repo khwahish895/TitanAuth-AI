@@ -1,0 +1,7 @@
+{
+  "name": "TitanAuth AI",
+  "description": "A sophisticated, AI-enhanced authentication system featuring real-time security analysis, adaptive threat detection simulations, and a sleek modern interface powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
